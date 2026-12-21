@@ -1,4 +1,4 @@
-# One-to-One Relationship
+# One-to-Many Relationship
 
 ## Technologies
 - Java 17
