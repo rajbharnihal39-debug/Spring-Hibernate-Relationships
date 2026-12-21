@@ -8,7 +8,7 @@
 - MySQL
 
 ## Example
-User and Passport
+Department and Employee
 
 ## Annotation
 @OneToMany
